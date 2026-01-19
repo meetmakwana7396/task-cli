@@ -56,3 +56,5 @@ Each successful command prints a confirmation message. Errors (like unknown IDs)
 ## Resetting your task list
 
 To start fresh, delete the `tasks.json` file in the directory where you run the CLI. A new empty file will be created automatically the next time you execute any command.
+
+Project page URL: https://roadmap.sh/projects/task-tracker
